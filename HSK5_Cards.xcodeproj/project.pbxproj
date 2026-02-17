@@ -1,0 +1,377 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		041CE8A02F445514004369E3 /* HSK5_CardsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041CE89F2F445514004369E3 /* HSK5_CardsApp.swift */; };
+		041CE8A42F445516004369E3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 041CE8A32F445516004369E3 /* Assets.xcassets */; };
+		041CE8A72F445516004369E3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 041CE8A62F445516004369E3 /* Preview Assets.xcassets */; };
+		041CE8AE2F445640004369E3 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041CE8AD2F445640004369E3 /* Models.swift */; };
+		041CE8B02F445729004369E3 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041CE8AF2F445729004369E3 /* Services.swift */; };
+		041CE8B22F445782004369E3 /* MainScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041CE8B12F445782004369E3 /* MainScreenView.swift */; };
+		041CE8B42F4457F2004369E3 /* CathegoryFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041CE8B32F4457F2004369E3 /* CathegoryFilterView.swift */; };
+		041CE8B62F445836004369E3 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041CE8B52F445836004369E3 /* SettingsView.swift */; };
+		041CE8B82F445865004369E3 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041CE8B72F445865004369E3 /* HistoryView.swift */; };
+		041CE8BA2F445994004369E3 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041CE8B92F445994004369E3 /* SpeechService.swift */; };
+		041CE8BC2F445A62004369E3 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041CE8BB2F445A62004369E3 /* FavoritesView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		041CE89C2F445514004369E3 /* HSK5_Cards.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HSK5_Cards.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		041CE89F2F445514004369E3 /* HSK5_CardsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HSK5_CardsApp.swift; sourceTree = "<group>"; };
+		041CE8A32F445516004369E3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		041CE8A62F445516004369E3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		041CE8AD2F445640004369E3 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		041CE8AF2F445729004369E3 /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		041CE8B12F445782004369E3 /* MainScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainScreenView.swift; sourceTree = "<group>"; };
+		041CE8B32F4457F2004369E3 /* CathegoryFilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CathegoryFilterView.swift; sourceTree = "<group>"; };
+		041CE8B52F445836004369E3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		041CE8B72F445865004369E3 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		041CE8B92F445994004369E3 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		041CE8BB2F445A62004369E3 /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		041CE8992F445514004369E3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		041CE8932F445513004369E3 = {
+			isa = PBXGroup;
+			children = (
+				041CE89E2F445514004369E3 /* HSK5_Cards */,
+				041CE89D2F445514004369E3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		041CE89D2F445514004369E3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				041CE89C2F445514004369E3 /* HSK5_Cards.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		041CE89E2F445514004369E3 /* HSK5_Cards */ = {
+			isa = PBXGroup;
+			children = (
+				041CE89F2F445514004369E3 /* HSK5_CardsApp.swift */,
+				041CE8B12F445782004369E3 /* MainScreenView.swift */,
+				041CE8B72F445865004369E3 /* HistoryView.swift */,
+				041CE8BB2F445A62004369E3 /* FavoritesView.swift */,
+				041CE8B52F445836004369E3 /* SettingsView.swift */,
+				041CE8B32F4457F2004369E3 /* CathegoryFilterView.swift */,
+				041CE8AD2F445640004369E3 /* Models.swift */,
+				041CE8AF2F445729004369E3 /* Services.swift */,
+				041CE8B92F445994004369E3 /* SpeechService.swift */,
+				041CE8A32F445516004369E3 /* Assets.xcassets */,
+				041CE8A52F445516004369E3 /* Preview Content */,
+			);
+			path = HSK5_Cards;
+			sourceTree = "<group>";
+		};
+		041CE8A52F445516004369E3 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				041CE8A62F445516004369E3 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		041CE89B2F445514004369E3 /* HSK5_Cards */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 041CE8AA2F445516004369E3 /* Build configuration list for PBXNativeTarget "HSK5_Cards" */;
+			buildPhases = (
+				041CE8982F445514004369E3 /* Sources */,
+				041CE8992F445514004369E3 /* Frameworks */,
+				041CE89A2F445514004369E3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HSK5_Cards;
+			productName = HSK5_Cards;
+			productReference = 041CE89C2F445514004369E3 /* HSK5_Cards.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		041CE8942F445513004369E3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					041CE89B2F445514004369E3 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 041CE8972F445513004369E3 /* Build configuration list for PBXProject "HSK5_Cards" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 041CE8932F445513004369E3;
+			productRefGroup = 041CE89D2F445514004369E3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				041CE89B2F445514004369E3 /* HSK5_Cards */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		041CE89A2F445514004369E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				041CE8A72F445516004369E3 /* Preview Assets.xcassets in Resources */,
+				041CE8A42F445516004369E3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		041CE8982F445514004369E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				041CE8BC2F445A62004369E3 /* FavoritesView.swift in Sources */,
+				041CE8B62F445836004369E3 /* SettingsView.swift in Sources */,
+				041CE8B82F445865004369E3 /* HistoryView.swift in Sources */,
+				041CE8AE2F445640004369E3 /* Models.swift in Sources */,
+				041CE8B22F445782004369E3 /* MainScreenView.swift in Sources */,
+				041CE8B02F445729004369E3 /* Services.swift in Sources */,
+				041CE8BA2F445994004369E3 /* SpeechService.swift in Sources */,
+				041CE8B42F4457F2004369E3 /* CathegoryFilterView.swift in Sources */,
+				041CE8A02F445514004369E3 /* HSK5_CardsApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		041CE8A82F445516004369E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		041CE8A92F445516004369E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		041CE8AB2F445516004369E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"HSK5_Cards/Preview Content\"";
+				DEVELOPMENT_TEAM = 8YA5L65S6V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AlexRoma.HSK5-Cards";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		041CE8AC2F445516004369E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"HSK5_Cards/Preview Content\"";
+				DEVELOPMENT_TEAM = 8YA5L65S6V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AlexRoma.HSK5-Cards";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		041CE8972F445513004369E3 /* Build configuration list for PBXProject "HSK5_Cards" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				041CE8A82F445516004369E3 /* Debug */,
+				041CE8A92F445516004369E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		041CE8AA2F445516004369E3 /* Build configuration list for PBXNativeTarget "HSK5_Cards" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				041CE8AB2F445516004369E3 /* Debug */,
+				041CE8AC2F445516004369E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 041CE8942F445513004369E3 /* Project object */;
+}
