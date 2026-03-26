@@ -150,6 +150,23 @@ struct HSK5MainView: View {
                             .shadow(color: .black.opacity(0.05), radius: 10, x: 0, y: 5)
                     )
                     .padding(.horizontal, 20)
+                    .gesture(
+                        DragGesture(minimumDistance: 50)
+                            .onEnded { value in
+                                // Проверяем, что свайп вверх (отрицательное значение height)
+                                if value.translation.height < -50 {
+                                    // Меняем слово
+                                    service.getRandomWord()
+                                    
+                                    // Сбрасываем UI состояния
+                                    withAnimation {
+                                        showPinyin = false
+                                        showTranslation = false
+                                        showExamples = false
+                                    }
+                                }
+                            }
+                    )
                     
                     // ПРИМЕРЫ
                     if showExamples && !word.examples.isEmpty {
@@ -187,29 +204,7 @@ struct HSK5MainView: View {
                 
                 Spacer()
                 
-                // 🔥 КНОПКА "СЛУЧАЙНОЕ СЛОВО"
-                Button(action: {
-                    service.getRandomWord()
-                    withAnimation {
-                        showPinyin = false
-                        showTranslation = false
-                        showExamples = false
-                    }
-                }) {
-                    HStack {
-                        Image(systemName: "dice.fill")
-                        Text("Случайное слово")
-                            .font(.headline)
-                    }
-                    .frame(maxWidth: .infinity)
-                    .padding()
-                    .background(Color.blue)
-                    .foregroundColor(.white)
-                    .cornerRadius(15)
-                }
-                .padding(.horizontal, 20)
-                .padding(.bottom, 30)
-                .padding(.top, 10)
+              
             }
         }
     }
@@ -239,4 +234,30 @@ struct HSK5MainView: View {
         }
 )
 
+*/
+
+/*
+// 🔥 КНОПКА "СЛУЧАЙНОЕ СЛОВО"
+Button(action: {
+    service.getRandomWord()
+    withAnimation {
+        showPinyin = false
+        showTranslation = false
+        showExamples = false
+    }
+}) {
+    HStack {
+        Image(systemName: "dice.fill")
+        Text("Случайное слово")
+            .font(.headline)
+    }
+    .frame(maxWidth: .infinity)
+    .padding()
+    .background(Color.blue)
+    .foregroundColor(.white)
+    .cornerRadius(15)
+}
+.padding(.horizontal, 20)
+.padding(.bottom, 30)
+.padding(.top, 10)
 */
